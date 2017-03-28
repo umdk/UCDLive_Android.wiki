@@ -57,7 +57,7 @@
 - 设备要求：搭载 Android 系统的设备
 - 系统要求：
     - 硬编: Android 4.3+ (API 18+)
-    - 软编: Android 4.0.3+ (API 15+)
+    - 软编: Android 4.0.3+ (API 18+)
 
 <a name="3.3"></a>
 ## 3.3 混淆说明
